@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "+VSimG0spWY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Octarin\\RiderProjects\\TaskManagerWPF\\TaskManagerWPF\\TaskManagerWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Octarin\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.2\\communitytoolkit.mvvm.8.4.2.nupkg.sha512",
+    "C:\\Users\\Octarin\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0-preview.4.26230.115\\microsoft.extensions.dependencyinjection.11.0.0-preview.4.26230.115.nupkg.sha512",
+    "C:\\Users\\Octarin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0-preview.4.26230.115\\microsoft.extensions.dependencyinjection.abstractions.11.0.0-preview.4.26230.115.nupkg.sha512"
+  ],
+  "logs": []
+}
